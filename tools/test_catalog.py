@@ -4485,7 +4485,7 @@ class PrecheckTest(Base):
 
     def test_tested_records_in_a_repo_with_several_entries_need_an_id(self):
         rows = self.pc.tested_rows(self.entry(summary="Tested on MPC X."), [{"version": "1", "device": "MPC X"}], 3)
-        self.assertTrue(any(l == self.pc.CHECK for l, _ in rows), rows)
+        self.assertTrue(any(l == self.pc.NOTE for l, _ in rows), rows)
         rows = self.pc.tested_rows(self.entry(summary="Tested on MPC X."), [{"version": "1", "device": "MPC X"}], 1)
         self.assertEqual(self.levels(rows), [self.pc.PASS])
         rows = self.pc.tested_rows(self.entry(summary="Works."), [], 1)

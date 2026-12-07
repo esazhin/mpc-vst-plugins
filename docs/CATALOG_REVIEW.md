@@ -77,7 +77,7 @@ PR) or `/merge-check all` (every `precheck-clean` PR) re-checks the current head
    - Say up front if the plugin restarts MPC, needs root, writes outside its own folder, can't run alongside a legacy mod,
      or works only on some MPC OS versions. The detail goes in the README (#438, #706, #724, #876).
    - Testing claims match what was tested: one device means "tested on", not "supports" (#437, #685). A claim with no `tested.json`
-     record (the pre-check's warning) is an optional improvement to suggest, not a blocker: adding the record is the author's call
+     record (the pre-check shows it as a note) is an optional improvement to suggest, not a blocker: adding the record is the author's call
      (2026-12-07).
 5. **Screenshot:** a `raw.githubusercontent.com` URL pinned to a tag or commit, never a branch, so the image can't change
    under the card. Open it: it shows the plugin's MPC page, and no manufacturer logo. Optional, but ask for one on a new

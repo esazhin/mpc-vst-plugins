@@ -264,7 +264,7 @@ def tested_rows(e, records, repo_entries):
     mine = [r for r in records if isinstance(r, dict) and (r.get("id") == e["id"] or ("id" not in r and repo_entries == 1))]
     rows = []
     if claim and not mine:
-        rows.append((CHECK, "the summary claims testing, but `tested.json` has no record for `%s`%s"
+        rows.append((NOTE, "the summary claims testing, but `tested.json` has no record for `%s`: optional, a record lets the card list as Verified%s"
                      % (e["id"], " (this repo has %d entries, so each record needs an `\"id\"`)" % repo_entries if repo_entries > 1 else "")))
     elif claim:
         rows.append((PASS, "summary's testing claim has a `tested.json` record (%s)"
