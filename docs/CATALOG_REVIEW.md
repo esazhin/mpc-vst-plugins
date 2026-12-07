@@ -70,12 +70,15 @@ PR) or `/merge-check all` (every `precheck-clean` PR) re-checks the current head
 4. **Summary:** 350 characters or fewer (CI enforces it), plain description, no marketing, no other company's name used
    as a brand ("M1-style" in the summary or tags is fine; a manufacturer name or logo in the plugin name, skin or
    screenshot is not: `docs/CATALOG.md` principle 6). It describes the plugin itself:
-   - No credit lines. The `author` field carries credit (#437).
+   - No thank-you or promotional credit lines: the `author` field carries credit (#437). A short factual note that the plugin is
+     built on someone else's engine ("Built on X's emulator") is fine in the summary, and item 14 asks for it somewhere (2026-12-07).
    - Plain ASCII punctuation (#453).
    - Tags agree with it (#685).
    - Say up front if the plugin restarts MPC, needs root, writes outside its own folder, can't run alongside a legacy mod,
      or works only on some MPC OS versions. The detail goes in the README (#438, #706, #724, #876).
-   - Testing claims match what was tested: one device means "tested on", not "supports" (#437, #685).
+   - Testing claims match what was tested: one device means "tested on", not "supports" (#437, #685). A claim with no `tested.json`
+     record (the pre-check's warning) is an optional improvement to suggest, not a blocker: adding the record is the author's call
+     (2026-12-07).
 5. **Screenshot:** a `raw.githubusercontent.com` URL pinned to a tag or commit, never a branch, so the image can't change
    under the card. Open it: it shows the plugin's MPC page, and no manufacturer logo. Optional, but ask for one on a new
    entry (comment template below). Check that the file exists at that tag and that it's in the author's own repo, not

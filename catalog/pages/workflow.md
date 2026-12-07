@@ -146,7 +146,8 @@ Do this, in order, and stop to ask me before you push or open a pull request:
    lowercase tags. No versions or checksums: the catalog reads those from my
    releases.
 5. The summary describes what the plugin sounds like or does, in plain ASCII,
-   with no credit lines. It says up front if the plugin restarts MPC, needs
+   with no thank-you lines (a short note that it is built on someone else's
+   engine is fine). It says up front if the plugin restarts MPC, needs
    root, writes outside its folder or works only on some MPC OS versions. It
    claims only testing I tell you I did. Ask me if unsure.
 6. If I have a screenshot of the plugin's MPC screen committed to my repo, add

@@ -52,7 +52,7 @@ Reviewers check new entries against [docs/CATALOG_REVIEW.md](../docs/CATALOG_REV
 These are the points reviewers most often send back:
 - **Name and id:** `author` is the name you want shown (it's public). Don't reuse another author's plugin name or `id`,
   and don't put "OpenMPC" in the name.
-- **Summary:** it describes the plugin, with no credit lines and plain ASCII punctuation. It says up front if the plugin
+- **Summary:** it describes the plugin, with no thank-you lines and plain ASCII punctuation (a short note that it is built on someone else's engine is fine). It says up front if the plugin
   restarts MPC, needs root, writes outside its folder or works only on some MPC OS versions. It claims only the testing
   you did.
 - **Screenshot:** it comes from your own repo, and the file exists at the pinned tag.
